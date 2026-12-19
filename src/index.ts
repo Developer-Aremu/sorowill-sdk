@@ -536,3 +536,12 @@ export type { DeFiProtocol, PoolInfo, PoolReserves, StakePosition } from './defi
 
 export { InMemoryNftBackend, NftClient, NftError, validateNftMetadata } from './nft';
 export type { Listing, Nft, NftAttribute, NftBackend, NftMetadata } from './nft';
+
+export { Dao, DaoError } from './dao';
+export type {
+  DaoOptions,
+  Proposal,
+  ProposalStatus,
+  SpendAction,
+  VoteChoice,
+} from './dao';
