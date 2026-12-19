@@ -506,3 +506,19 @@ export {
   isWillStatus,
 } from './typeGuards';
 export type { RpcTransaction } from './typeGuards';
+
+export {
+  ChainRegistry,
+  InteropClient,
+  InteropError,
+  parseWrappedAssetId,
+  wrappedAssetId,
+} from './interop';
+export type {
+  BridgeProvider,
+  ChainInfo,
+  TransferQuote,
+  TransferReceipt,
+  TransferRequest,
+  TransferState,
+} from './interop';
