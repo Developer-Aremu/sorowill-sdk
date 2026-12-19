@@ -507,41 +507,22 @@ export {
 } from './typeGuards';
 export type { RpcTransaction } from './typeGuards';
 
-export {
-  ChainRegistry,
-  InteropClient,
-  InteropError,
-  parseWrappedAssetId,
-  wrappedAssetId,
-} from './interop';
-export type {
-  BridgeProvider,
-  ChainInfo,
-  TransferQuote,
-  TransferReceipt,
-  TransferRequest,
-  TransferState,
-} from './interop';
+export { ServiceLocator, ServiceNotFoundError } from './serviceLocator';
+
+export { weaveAspects } from './aspects';
+export type { Aspect, JoinPoint } from './aspects';
 
 export {
-  DeFiRegistry,
-  accruedRewards,
-  aprToApy,
-  getAmountOut,
-  priceImpactBps,
-  quoteAddLiquidity,
-  quoteRemoveLiquidity,
-} from './defi';
-export type { DeFiProtocol, PoolInfo, PoolReserves, StakePosition } from './defi';
+  DecoratorChain,
+  chain as chainDecorators,
+  component as createComponent,
+  composeDecorators,
+  decorate as decorateComponent,
+  withResultMapper,
+  withRetryDecorator,
+  withTimeoutDecorator,
+} from './decoratorPattern';
+export type { Component as DecoratedComponent, ComponentDecorator } from './decoratorPattern';
 
-export { InMemoryNftBackend, NftClient, NftError, validateNftMetadata } from './nft';
-export type { Listing, Nft, NftAttribute, NftBackend, NftMetadata } from './nft';
-
-export { Dao, DaoError } from './dao';
-export type {
-  DaoOptions,
-  Proposal,
-  ProposalStatus,
-  SpendAction,
-  VoteChoice,
-} from './dao';
+export { ObjectPool, PoolClosedError } from './objectPool';
+export type { ObjectPoolOptions, PoolStats } from './objectPool';
