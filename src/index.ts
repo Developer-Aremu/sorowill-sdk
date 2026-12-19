@@ -522,3 +522,14 @@ export type {
   TransferRequest,
   TransferState,
 } from './interop';
+
+export {
+  DeFiRegistry,
+  accruedRewards,
+  aprToApy,
+  getAmountOut,
+  priceImpactBps,
+  quoteAddLiquidity,
+  quoteRemoveLiquidity,
+} from './defi';
+export type { DeFiProtocol, PoolInfo, PoolReserves, StakePosition } from './defi';
