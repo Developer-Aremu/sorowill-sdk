@@ -533,3 +533,6 @@ export {
   quoteRemoveLiquidity,
 } from './defi';
 export type { DeFiProtocol, PoolInfo, PoolReserves, StakePosition } from './defi';
+
+export { InMemoryNftBackend, NftClient, NftError, validateNftMetadata } from './nft';
+export type { Listing, Nft, NftAttribute, NftBackend, NftMetadata } from './nft';
